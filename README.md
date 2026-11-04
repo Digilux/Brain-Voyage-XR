@@ -121,7 +121,7 @@ UI scripts are prefixed with `UI_` (timer, attempt counter, score display, leade
 
 Developed by Professor Alex M. Lee at Arizona State University and Dr. Lauren Petley at Clarkson University.
 
-Secondary developers include: Bo Li, Shreyak Duggirala, Hemanthsai Konatham, Jack Rich.
+Secondary developers include: Bo Li, Shreyak Duggirala (ASU), Hemanthsai Konatham (ASU), Jack Rich (ASU).
 
 More information can be found on our website: https://webspace.clarkson.edu/projects/HAL/public_html/BVXR_index.html
 
