@@ -2,7 +2,7 @@
 
 A mixed reality brain anatomy game for Meta Quest. Players are guided through a series of goals, each asking them to find and touch a specific region of a 3D brain model, using hand tracking or Touch controllers.
 
-Built in Unity 6 with the XR Interaction Toolkit and Universal Render Pipeline with a three and 1/2 year development period starting in 2023. Beta under the project name, 2025_Brain_X.
+Built in Unity 6 with the XR Interaction Toolkit and Universal Render Pipeline with a three and half year development period starting in 2023. Beta under the project name, 2025_Brain_X.
 
 ![Status: Beta](https://img.shields.io/badge/status-beta-orange)
 ---
@@ -121,7 +121,7 @@ UI scripts are prefixed with `UI_` (timer, attempt counter, score display, leade
 
 Developed by Professor Alex M. Lee at Arizona State University and Dr. Lauren Petley at Clarkson University.
 
-Secondary developers include: Bo Li, Shreyak Duggirala, Hemanthsai Konatham, Jack Rich.
+Secondary developers include: Bo Li, Shreyak Duggirala (ASU), Hemanthsai Konatham (ASU), Jack Rich (ASU).
 
 More information can be found on our website: https://webspace.clarkson.edu/projects/HAL/public_html/BVXR_index.html
 
