@@ -1324,8 +1324,8 @@
                 },
                 {
                     "name": "",
-                    "id": "5c3fc58d-2903-47db-86a3-5d445cbbfb86",
-                    "path": "<OculusTouchController>{LeftHand}/thumbstickClicked",
+                    "id": "4f1e994d-62b2-40d5-9c85-fb0042ab4368",
+                    "path": "<XRSimulatedController>{LeftHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -1335,8 +1335,8 @@
                 },
                 {
                     "name": "",
-                    "id": "55448d53-0057-4457-a99f-e5edaf8ab97a",
-                    "path": "<QuestProTouchController>{LeftHand}/thumbstickClicked",
+                    "id": "c4516bd4-2248-4edd-b877-56f249212dc9",
+                    "path": "<OculusTouchController>{LeftHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -1346,8 +1346,19 @@
                 },
                 {
                     "name": "",
-                    "id": "9031fe0e-132d-4530-8f9b-7bed55bfbf86",
-                    "path": "<QuestTouchPlusController>{LeftHand}/thumbstickClicked",
+                    "id": "99ada054-dc99-44be-a669-128966141253",
+                    "path": "<QuestTouchPlusController>{LeftHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Menu Confirm",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c62b8cd7-7882-4724-927f-e7a491747683",
+                    "path": "<QuestProTouchController>{LeftHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -2607,8 +2618,8 @@
                 },
                 {
                     "name": "",
-                    "id": "31602c5f-4632-4b48-88d1-b9abd544028c",
-                    "path": "<QuestProTouchController>{RightHand}/thumbstickClicked",
+                    "id": "4afbe713-6239-49c9-9864-47fb2f67c886",
+                    "path": "<XRSimulatedController>{RightHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -2619,7 +2630,18 @@
                 {
                     "name": "",
                     "id": "87926094-4bd7-4661-ac22-cb3155f53082",
-                    "path": "<QuestTouchPlusController>{RightHand}/thumbstickClicked",
+                    "path": "<OculusTouchController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Menu Confirm",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "31602c5f-4632-4b48-88d1-b9abd544028c",
+                    "path": "<QuestProTouchController>{RightHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -2630,7 +2652,7 @@
                 {
                     "name": "",
                     "id": "88e2cd72-fc88-4558-a029-3b5f20b89ad7",
-                    "path": "<OculusTouchController>{RightHand}/thumbstickClicked",
+                    "path": "<QuestTouchPlusController>{RightHand}/primaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

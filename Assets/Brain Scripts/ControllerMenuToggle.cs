@@ -40,6 +40,14 @@ public class ControllerMenuToggle : MonoBehaviour
         SetMenuVisible(isShowing);
     }
 
+    public bool IsShowing => isShowing;
+
+    public void SetVisible(bool visible)
+    {
+        isShowing = visible;
+        SetMenuVisible(visible);
+    }
+
     private void SetMenuVisible(bool visible)
     {
         if (menuRoot) menuRoot.SetActive(visible);

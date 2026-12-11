@@ -27808,7 +27808,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &900977195
 RectTransform:
   m_ObjectHideFlags: 0
@@ -42032,6 +42032,8 @@ MonoBehaviour:
   - {fileID: 233443830}
   joystickAction: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   confirmAction: {fileID: -676589176240259434, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  menuRoot: {fileID: 1468427681}
+  menuCanvasGroup: {fileID: 1468427683}
   locomotionProvider: {fileID: 2081610947}
   highlightColor: {r: 0, g: 0, b: 1, a: 1}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
@@ -42049,7 +42051,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca62db596777c6a42942acb47c712b5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  menuToggleAction: {fileID: 5224957842685419179, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  menuToggleAction: {fileID: 0}
   menuRoot: {fileID: 1468427681}
   menuCanvasGroup: {fileID: 1468427683}
 --- !u!1 &1326067146
@@ -42458,17 +42460,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f58c1039760d402ab47e8d22b28580c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  videoPlayerComponent: {fileID: 1342970497}
-  videoDisplayScreen: {fileID: 275525643}
-  videoRenderTexture: {fileID: 8400000, guid: e20e63a559228274fb9c24917cb9b699, type: 2}
-  playPauseButton: {fileID: 0}
-  playPauseButtonText: {fileID: 0}
-  skipForwardButton: {fileID: 0}
-  skipBackwardButton: {fileID: 0}
-  timeScrubSlider: {fileID: 0}
-  videoControlsCanvas: {fileID: 0}
-  isVideoPlaying: 0
-  isSliderBeingDragged: 0
 --- !u!1 &1352069883
 GameObject:
   m_ObjectHideFlags: 0
@@ -53122,6 +53113,8 @@ MonoBehaviour:
   rightDiagramToggleAction: {fileID: 8405370381528501225, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   leftDiagramCanvas: {fileID: 1497785517}
   rightDiagramCanvas: {fileID: 1535836954}
+  leftControllerMenuToggle: {fileID: 1325720752}
+  rightControllerMenuToggle: {fileID: 1969013007}
 --- !u!54 &1659866884
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -65970,7 +65963,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbd793c86234dd544af9a3baf8431627, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  debugLog: 1
+  debugLog: 0
   menuButtons:
   - {fileID: 871518958}
   - {fileID: 1235406948}
@@ -65979,6 +65972,8 @@ MonoBehaviour:
   - {fileID: 146353119}
   joystickAction: {fileID: 714579568408180321, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   confirmAction: {fileID: -2657416982804791296, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  menuRoot: {fileID: 518525673}
+  menuCanvasGroup: {fileID: 518525675}
   locomotionProvider: {fileID: 2081610947}
   highlightColor: {r: 0, g: 0, b: 1, a: 1}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
@@ -65996,7 +65991,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca62db596777c6a42942acb47c712b5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  menuToggleAction: {fileID: -7453572487768472481, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  menuToggleAction: {fileID: 0}
   menuRoot: {fileID: 518525673}
   menuCanvasGroup: {fileID: 518525675}
 --- !u!1 &1971845247

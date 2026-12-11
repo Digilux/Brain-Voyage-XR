@@ -15,6 +15,12 @@ public class JoystickMenuNavigator : MonoBehaviour
     public InputActionReference joystickAction;   // thumbstick Y axis
     public InputActionReference confirmAction;     // joystick press OR A/X button
 
+    [Header("Menu visibility gate")]
+    [Tooltip("This hand's menu canvas (same as ControllerMenuToggle's Menu Root). Input is ignored while it's hidden.")]
+    public GameObject menuRoot;
+    [Tooltip("Optional: same Canvas Group as ControllerMenuToggle's Menu Canvas Group.")]
+    public CanvasGroup menuCanvasGroup;
+
     [Header("Locomotion to disable while menu is open")]
     public MonoBehaviour locomotionProvider; // drag your ContinuousMoveProvider here
 
@@ -59,6 +65,7 @@ public class JoystickMenuNavigator : MonoBehaviour
     {
         if (menuButtons == null || menuButtons.Count == 0) return;
         if (joystickAction == null) return;
+        if (!IsMenuVisible()) { _joystickWasNeutral = true; return; }
 
         float y = joystickAction.action.ReadValue<Vector2>().y;
 
@@ -93,12 +100,20 @@ public class JoystickMenuNavigator : MonoBehaviour
         RefreshHighlight();
     }
 
+    private bool IsMenuVisible()
+    {
+        if (menuRoot && !menuRoot.activeInHierarchy) return false;
+        if (menuCanvasGroup && (!menuCanvasGroup.interactable || menuCanvasGroup.alpha <= 0f)) return false;
+        return true;
+    }
+
+
     private void OnConfirm(InputAction.CallbackContext ctx)
     {
+        if (!IsMenuVisible()) return;
         if (menuButtons == null || _selectedIndex >= menuButtons.Count) return;
         menuButtons[_selectedIndex]?.onClick.Invoke();
     }
-
     private void RefreshHighlight()
     {
         for (int i = 0; i < menuButtons.Count; i++)

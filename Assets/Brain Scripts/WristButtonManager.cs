@@ -38,6 +38,12 @@ public class WristButtonManager : MonoBehaviour
     public GameObject leftDiagramCanvas;
     [Tooltip("Drag R_DiagramCanvas here.")]
     public GameObject rightDiagramCanvas;
+    [Tooltip("Left controller's ControllerMenuToggle (toggled by Y).")]
+    public ControllerMenuToggle leftControllerMenuToggle;
+    [Tooltip("Right controller's ControllerMenuToggle (toggled by B).")]
+    public ControllerMenuToggle rightControllerMenuToggle;
+
+    private float lastDiagramToggleTime = -1f;
 
     private bool moveToolOn = true;   // Move tool starts active, matching old default
     private bool pivotToolOn = false;
@@ -70,15 +76,20 @@ public class WristButtonManager : MonoBehaviour
     }
 
     private void OnLeftDiagramTogglePressed(InputAction.CallbackContext ctx)
-    {
-        if (leftDiagramCanvas)
-            leftDiagramCanvas.SetActive(!leftDiagramCanvas.activeSelf);
-    }
+    => ToggleHand(leftDiagramCanvas, leftControllerMenuToggle, "Left");
 
     private void OnRightDiagramTogglePressed(InputAction.CallbackContext ctx)
+        => ToggleHand(rightDiagramCanvas, rightControllerMenuToggle, "Right");
+
+    private void ToggleHand(GameObject diagram, ControllerMenuToggle menu, string side)
     {
-        if (rightDiagramCanvas)
-            rightDiagramCanvas.SetActive(!rightDiagramCanvas.activeSelf);
+        // This hand's diagram is the source of truth, so its diagram + menu flip together
+        bool show = diagram ? !diagram.activeSelf : (menu && !menu.IsShowing);
+
+        if (diagram) diagram.SetActive(show);
+        if (menu) menu.SetVisible(show);
+
+        VRDebugText.Log($"{side} Diagram+Menu: {(show ? "ON" : "OFF")}");
     }
 
     public void OnResetButtonPressed()
