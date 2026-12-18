@@ -39,16 +39,14 @@ public class PivotYRotateInteractable : XRGrabInteractable
         trackRotation = false;   // we compute rotation manually below — no snap-to-hand
     }
 
-    private void OnEnable()
+    protected override void OnEnable()
     {
-        if (leftJoystickAction != null) leftJoystickAction.action.Enable();
-        if (rightJoystickAction != null) rightJoystickAction.action.Enable();
+        base.OnEnable();
     }
 
-    private void OnDisable()
+    protected override void OnDisable()
     {
-        if (leftJoystickAction != null) leftJoystickAction.action.Disable();
-        if (rightJoystickAction != null) rightJoystickAction.action.Disable();
+        base.OnDisable();
     }
 
     protected override void OnSelectEntered(SelectEnterEventArgs args)
