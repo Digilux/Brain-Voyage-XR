@@ -27,6 +27,12 @@ public class StripUnwantedPermissions : IPostGenerateGradleAndroidProject
         "com.oculus.permission.USE_ANCHOR_API",
     };
 
+    // Feature declarations that need a permission we removed
+    private static readonly string[] FeaturesToRemove =
+    {
+        "oculus.software.eye_tracking",
+    };
+
     private const string AndroidNs = "http://schemas.android.com/apk/res/android";
     private const string ToolsNs = "http://schemas.android.com/tools";
     private const string XmlnsNs = "http://www.w3.org/2000/xmlns/";
@@ -63,8 +69,23 @@ public class StripUnwantedPermissions : IPostGenerateGradleAndroidProject
             manifest.PrependChild(el);
         }
 
+        foreach (string feature in FeaturesToRemove)
+        {
+            XmlElement el = doc.CreateElement("uses-feature");
+
+            XmlAttribute nameAttr = doc.CreateAttribute("android", "name", AndroidNs);
+            nameAttr.Value = feature;
+            el.Attributes.Append(nameAttr);
+
+            XmlAttribute nodeAttr = doc.CreateAttribute("tools", "node", ToolsNs);
+            nodeAttr.Value = "remove";
+            el.Attributes.Append(nodeAttr);
+
+            manifest.PrependChild(el);
+        }
+
         doc.Save(manifestPath);
-        Debug.Log($"[StripUnwantedPermissions] Marked {PermissionsToRemove.Length} permissions for removal.");
+        Debug.Log($"[StripUnwantedPermissions] Marked {PermissionsToRemove.Length} permissions and {FeaturesToRemove.Length} features for removal.");
     }
 }
 #endif
