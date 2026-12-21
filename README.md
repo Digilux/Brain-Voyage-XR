@@ -1,4 +1,4 @@
-# Shawn's Voyage XR
+# Brain Voyage XR
 
 A mixed reality brain anatomy game for Meta Quest. Players are guided through a series of goals, each asking them to find and touch a specific region of a 3D brain model, using hand tracking or Touch controllers.
 
