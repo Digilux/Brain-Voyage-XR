@@ -125,6 +125,9 @@ Secondary developers include: Bo Li, Shreyak Duggirala (ASU), Hemanthsai Konatha
 
 More information can be found on our website: https://webspace.clarkson.edu/projects/HAL/public_html/BVXR_index.html
 
+## Privacy Policy
+
+https://github.com/Digilux/Brain-Voyage-XR/blob/main/Privacy_Policy.md
 
 ## License
 
